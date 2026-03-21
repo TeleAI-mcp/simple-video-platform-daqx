@@ -1,2 +1,3 @@
-# simple-video-platform-daqx
-Automated issue comment bot repository
+# Simple Video Platform Daqx
+
+Automated issue comment bot repository.
